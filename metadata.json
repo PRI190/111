@@ -1,0 +1,6 @@
+{
+  "name": "VendorBridge",
+  "description": "A modern, professional enterprise Procurement & Vendor Management ERP system with structured workflows, vendor management, Quotation comparisons, POs, and dynamic analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
